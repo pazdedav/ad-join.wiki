@@ -1,0 +1,6 @@
+- Azure Functions PowerShell [developer guide](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-powershell?tabs=portal)
+- [ARM JSON Template](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-resource-manager?tabs=visual-studio-code%2Cazure-cli) for Functions
+- CAF - Recommended [naming](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/naming-and-tagging) and tagging
+- Template [functions](https://docs.microsoft.com/en-us/azure/azure-resource-manager/templates/template-functions)
+- Resource names [rules](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/resource-name-rules) and restrictions
+- ARM JSON templates [reference](https://docs.microsoft.com/en-us/azure/templates/microsoft.web/2020-06-01/serverfarms)
